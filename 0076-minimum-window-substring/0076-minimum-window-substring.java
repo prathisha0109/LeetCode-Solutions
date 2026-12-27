@@ -2,10 +2,6 @@
 class Solution {
     public String minWindow(String s, String t) {
 
-        if (s.length() < t.length()) {
-            return "";
-        }
-
         int[] freq = new int[128];
 
         // Store frequency of characters in t
@@ -28,20 +24,19 @@ class Solution {
 
             freq[c]--;
 
-            // All required characters are found
             while (count == 0) {
+                int currlen = right-left+1;
 
-                // Update minimum window
-                if (right - left + 1 < minLen) {
-                    minLen = right - left + 1;
+                if (currlen < minLen) {
+                    minLen = currlen;
                     start = left;
                 }
 
-                char leftChar = s.charAt(left);
+                char ch = s.charAt(left);
 
-                freq[leftChar]++;
+                freq[ch]++;
 
-                if (freq[leftChar] > 0) {
+                if (freq[ch] > 0) {
                     count++;
                 }
 
