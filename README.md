@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/prathisha0109/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0084-largest-rectangle-in-histogram](https://github.com/prathisha0109/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 ## Stack
 |  |
@@ -33,5 +34,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/prathisha0109/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0072-edit-distance](https://github.com/prathisha0109/LeetCode-Solutions/tree/master/0072-edit-distance) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/prathisha0109/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
